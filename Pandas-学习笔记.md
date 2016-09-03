@@ -1,6 +1,6 @@
 首先开启 Jupyter notebook
 
-    Jupyter notebook
+    jupyter notebook
 
 在 jupyter notebook 中直接显示图表：
 
