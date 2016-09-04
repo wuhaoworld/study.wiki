@@ -26,3 +26,28 @@ plt.show() #在终端下录入的话，需要调用 show，在 jupyter notebook 
 效果如下：
 
 ![](http://7xossd.com1.z0.glb.clouddn.com/16-9-4/11313757.jpg)
+
+### 绘制柱状图
+
+```python
+import numpy as np
+from matplotlib import pyplot as plt
+plt.figure(figsize=(9,6))
+X = np.arange(8)+1
+#Y1 = np.random.uniform(0.5,1.0,n)
+Y1 = [0.1,0.2,0.3,0.1,0.2,0.3,0.1,0.2]
+Y2 = np.random.uniform(0.5,1.0,n)
+plt.bar(X,Y1,width = 0.35,facecolor = 'lightskyblue',edgecolor = 'white')
+#width:柱的宽度
+plt.bar(X+0.35,Y2,width = 0.35,facecolor = 'yellowgreen',edgecolor = 'white')
+plt.ylim(0,+1.25)
+## 加上 Text
+for x,y in zip(X,Y1):
+    plt.text(x+0.2, y+0.05, '%.2f' % y, ha='center', va= 'bottom')
+
+for x,y in zip(X,Y2):
+    plt.text(x+0.6, y+0.05, '%.2f' % y, ha='center', va= 'bottom')
+plt.show()
+```
+
+![](http://7xossd.com1.z0.glb.clouddn.com/16-9-4/4870272.jpg)
