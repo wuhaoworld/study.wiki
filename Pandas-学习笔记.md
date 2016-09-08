@@ -5,7 +5,7 @@
 在 jupyter notebook 中直接显示图表：
 
 ```python
-%matplotlib inline 
+%matplotlib inline
 ```
 
 Pandas通过整合 matplotlib 实现了基于 DataFrame 的一些作图功能。下面的数据是每年美国男女出生数据：
